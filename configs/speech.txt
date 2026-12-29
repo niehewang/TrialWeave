@@ -1,0 +1,6 @@
+-r ../requirements.txt
+soundfile==0.13.1
+pyarrow==18.1.0
+kaldi-native-fbank==1.21.2
+onnxruntime==1.20.1
+torch==2.5.1

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+title: "TrialWeave"
+message: "Cite TrialWeave as software and include the exact source commit used."
+authors:
+  - name: TrialWeave contributors
+abstract: "Auditing speaker verification models from displayed similarity scores with endpoint-dependent normalization and quantization."
+keywords:
+  - speaker verification
+  - score normalization
+  - quantization
+  - model fingerprinting
